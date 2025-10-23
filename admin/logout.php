@@ -1,0 +1,1 @@
+<?php session_start(); unset($_SESSION['admin_logged']); header('Location: /mi_tortuga_final/admin/login.php'); exit; ?>
